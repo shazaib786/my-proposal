@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For You ❤️</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            background: #ffe6e6;
+        }
+        h1 {
+            color: #ff4d4d;
+        }
+        .btn {
+            padding: 10px 20px;
+            margin: 10px;
+            font-size: 18px;
+            border: none;
+            cursor: pointer;
+            border-radius: 10px;
+        }
+        #yes {
+            background-color: #ff4d4d;
+            color: white;
+        }
+        #no {
+            background-color: grey;
+            color: white;
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Hi Amorcito ❤️</h1>
+    <p>I made this just for you...</p>
+
+    <p>
+        From the day I met you, something felt different.  
+        You make my days better without even trying.  
+    </p>
+
+    <h2>Will you be mine? 💖</h2>
+
+    <button id="yes" class="btn" onclick="yesClicked()">Yes 💖</button>
+    <button id="no" class="btn" onmouseover="moveButton()">No 😅</button>
+
+    <script>
+        function yesClicked() {
+            alert("You just made me the luckiest person ❤️");
+        }
+
+        function moveButton() {
+            let x = Math.random() * window.innerWidth;
+            let y = Math.random() * window.innerHeight;
+            document.getElementById('no').style.left = x + 'px';
+            document.getElementById('no').style.top = y + 'px';
+        }
+    </script>
+
+</body>
+</html>
